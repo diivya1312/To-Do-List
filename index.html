@@ -1,0 +1,62 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>My Tasks | To-Do App</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+
+<body>
+  <div class="container">
+    <header>
+      <h1>✨ My Tasks</h1>
+      <p class="subtitle">Stay organized, stay productive</p>
+    </header>
+
+    <div class="task-input-section">
+      <input
+        type="text"
+        id="taskInput"
+        placeholder="What needs to be done?"
+        autocomplete="off"
+      />
+      <button id="addTaskBtn" class="add-btn">
+        <span>+</span> Add Task
+      </button>
+    </div>
+
+    <div class="task-stats">
+      <div class="stat">
+        <span class="stat-label">Total</span>
+        <span class="stat-value" id="totalTasks">0</span>
+      </div>
+      <div class="stat">
+        <span class="stat-label">Completed</span>
+        <span class="stat-value" id="completedTasks">0</span>
+      </div>
+      <div class="stat">
+        <span class="stat-label">Pending</span>
+        <span class="stat-value" id="pendingTasks">0</span>
+      </div>
+    </div>
+
+    <section class="tasks-section">
+      <div class="tasks-header">
+        <h2>Tasks</h2>
+        <button id="clearCompletedBtn" class="clear-btn">
+          Clear Completed
+        </button>
+      </div>
+
+      <ul id="taskList" class="task-list"></ul>
+
+      <div id="emptyState" class="empty-state">
+        <p>📝 No tasks yet. Add one to get started!</p>
+      </div>
+    </section>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>
